@@ -2,6 +2,8 @@
 
 Enlace a incidencias reportadas: https://github.com/jposoriob1/Pruebas_Automatizadas_Semana8/issues
 
+Link a Documento estrategia de pruebas: https://docs.google.com/document/d/1yBvp-eOjJmoH6RE38P85eO9QH0cPzFcZK5FL4LbP_jA/edit?usp=sharing
+
 Link al Video de presentacion: 
 
 ### Funcinalidades a probar

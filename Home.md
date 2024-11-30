@@ -1,6 +1,7 @@
 ### ENTREGA SEMANA 8 ‐ GRUPO 18
 
 Enlace a incidencias reportadas: https://github.com/jposoriob1/Pruebas_Automatizadas_Semana8/issues
+
 Link al Video de presentacion: 
 
 ### Funcinalidades a probar

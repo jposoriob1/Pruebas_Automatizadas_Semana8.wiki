@@ -4,7 +4,7 @@ Enlace a incidencias reportadas: https://github.com/jposoriob1/Pruebas_Automatiz
 
 Link a Documento estrategia de pruebas: https://docs.google.com/document/d/1yBvp-eOjJmoH6RE38P85eO9QH0cPzFcZK5FL4LbP_jA/edit?usp=sharing
 
-Link al Video de presentacion: 
+Link al Video de presentacion: https://youtu.be/hoIBKX9SdbU
 
 ### Funcinalidades a probar
 * 	Title & description - settings
